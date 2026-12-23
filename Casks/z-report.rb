@@ -1,6 +1,6 @@
 cask "z-report" do
-  version "0.3.3"
-  sha256 "bea17d8d0a0d16eabe5c11fcccb8b6ed8bb4e2cfa1ffa19c419bb1a67fddfd70"
+  version "0.3.4"
+  sha256 "e08dbf72ea81d63e9f27fbbe470c9d210963ca29d9f3bf54d17c23ff97195c38"
 
   url "https://github.com/alikayhan/z-report/releases/download/v#{version}/Z-Report_#{version}_aarch64.dmg"
   name "Z Report"
